@@ -1,0 +1,18 @@
+student_id,name,department,gender,city,maths,science,english,attendance,total_marks,average_marks,percentage,grade,result
+101,Aarav Sharma,Computer Science,Male,Delhi,87.0,91.0,85.0,92,263.0,87.66666666666667,87.66666666666667,A,Pass
+102,Priya Verma,Computer Science,Female,Gurgaon,92.0,76.625,89.0,95,257.625,85.875,85.875,A,Pass
+103,Rohan Gupta,Commerce,Male,Delhi,76.0,72.0,80.0,85,228.0,76.0,76.0,B,Pass
+104,Ananya Singh,Computer Science,Female,Noida,68.0,74.0,78.125,78,220.125,73.375,73.375,B,Pass
+105,Karan Mehta,Commerce,Male,Gurgaon,54.0,61.0,58.0,70,173.0,57.666666666666664,57.666666666666664,D,Pass
+106,Sneha Kapoor,Management,Female,Delhi,95.0,93.0,97.0,98,285.0,95.0,95.0,A+,Pass
+107,Rahul Malhotra,Management,Male,Noida,81.0,79.0,84.0,88,244.0,81.33333333333333,81.33333333333333,A,Pass
+108,Neha Gupta,Commerce,Female,Gurgaon,73.0,77.0,75.0,82,225.0,75.0,75.0,B,Pass
+109,Vikas Sharma,Computer Science,Male,Delhi,45.0,52.0,48.0,65,145.0,48.333333333333336,48.333333333333336,E,Pass
+110,Pooja Mehta,Management,Female,Noida,89.0,91.0,87.0,94,267.0,89.0,89.0,A,Pass
+111,Arjun Verma,Commerce,Male,Delhi,66.0,63.0,70.0,76,199.0,66.33333333333333,66.33333333333333,C,Pass
+112,Simran Kaur,Management,Female,Gurgaon,78.0,82.0,80.0,89,240.0,80.0,80.0,A,Pass
+113,Mohit Singh,Computer Science,Male,Noida,59.0,64.0,61.0,72,184.0,61.333333333333336,61.33333333333333,C,Pass
+114,Kavya Sharma,Commerce,Female,Delhi,91.0,88.0,94.0,96,273.0,91.0,91.0,A+,Pass
+115,Aditya Kapoor,Management,Male,Gurgaon,84.0,86.0,82.0,90,252.0,84.0,84.0,A,Pass
+116,Riya Malhotra,Computer Science,Female,Noida,75.86666666666666,88.0,90.0,87,253.86666666666667,84.62222222222222,84.62222222222222,A,Pass
+117,Dev Mehta,Commerce,Male,Delhi,75.86666666666666,65.0,70.0,80,210.86666666666667,70.28888888888889,70.28888888888889,B,Pass

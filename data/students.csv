@@ -1,0 +1,22 @@
+
+student_id,name,department,gender,city,maths,science,english,attendance
+101,Aarav Sharma,Computer Science,Male,Delhi,87,91,85,92
+102,Priya Verma,Computer Science,Female,Gurgaon,92,,89,95
+103,Rohan Gupta,Commerce,Male,Delhi,76,72,80,85
+104,Ananya Singh,Computer Science,Female,Noida,68,74,,78
+105,Karan Mehta,Commerce,Male,Gurgaon,54,61,58,70
+106,Sneha Kapoor,Management,Female,Delhi,95,93,97,98
+107,Rahul Malhotra,Management,Male,Noida,81,79,84,88
+108,Neha Gupta,Commerce,Female,Gurgaon,73,77,75,82
+109,Vikas Sharma,Computer Science,Male,Delhi,45,52,48,65
+110,Pooja Mehta,Management,Female,Noida,89,91,87,94
+111,Arjun Verma,Commerce,Male,Delhi,66,63,70,76
+112,Simran Kaur,Management,Female,Gurgaon,78,82,80,89
+113,Mohit Singh,Computer Science,Male,Noida,59,64,61,72
+114,Kavya Sharma,Commerce,Female,Delhi,91,88,94,96
+115,Aditya Kapoor,Management,Male,Gurgaon,84,86,82,90
+101,Aarav Sharma,Computer Science,Male,Delhi,87,91,85,92
+116,Riya Malhotra,Computer Science,Female,Noida,105,88,90,87
+117,Dev Mehta,Commerce,Male,Delhi,-5,65,70,80
+
+
